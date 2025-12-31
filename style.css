@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+   --primary: #04bea6;
+   --secondary: #838383;
+
+    font-family: "Roboto", sans-serif;
+    display: flex;
+    justify-content: center;
+    background: white;
+}
+p{
+    color: var(--secondary);
+}
+.card{
+    width: 350px;
+    padding: 1.5rem;
+    box-shadow: rgba(4, 190, 166, 0.25) 0px 13px 27px -5px, rgba(4, 190, 166, 0.3) 0px 8px 16px -8px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+.img-wrapper{
+    height: 10rem;
+}
+.img-wrapper > img{
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+.header{
+    display: flex;
+}
+.header > div {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    align-items: center;
+}
+.header > div .content{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+}
+.header >div .content p:first-child {
+    text-transform: uppercase;
+    font-size: .85rem;
+}
+.header >div .content p:last-child{
+    font-size: .7rem;
+}
+.header >div .content h3{
+    font-size: 1.1rem;
+    color: #555555;
+}
+.slider{
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+.slider div:first-child{
+    background: var(--primary);
+    height: 0.2rem;
+    border-radius: 5px;
+    width: 100%;
+}
+.slider div:last-child{
+    display: flex;
+    justify-content: space-between;
+}
+.controls{
+    width: 80%;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 auto;
+}
+.a{
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+}
+.active{
+ font-size: 0.94rem;
+    color: #241e1e;   
+}
+.controls i{
+    font-size: 1.3rem;
+    cursor: pointer;
+}
+.play{
+    
+    border-radius: 50%;
+    border: 1px solid black;
+    padding: 0.3rem;
+}

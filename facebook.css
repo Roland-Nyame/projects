@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #f9f9f9;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.card{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.1rem;
+    padding: 4rem;
+}
+form{
+    width: 410px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.2rem;
+    backgroung: white;
+    box-shadow: rgba(17, 17, 26, 0.1) 0px 4px 16px, rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 56px;
+     align-items: center;
+}
+.card >form >div{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.9rem;
+    height: 100%;
+    width: 100%;
+    align-items: center;
+
+}
+input{
+    object-fit: contain;
+    width: 90%;
+    height: 50px;
+    align-items: center;
+    border-radius: 10px;
+    outline: none;
+    border:none ;
+    box-shadow: rgba(9, 30, 66, 0.25) 0px 4px 8px -2px, rgba(9, 30, 66, 0.08) 0px 0px 0px 1px;
+    text-align: justify 20px;
+}
+button{
+    object-fit: contain;
+    width: 90%;
+    height: 50px;
+    align-items: center;
+    border-radius: 10px;
+    outline: none;
+    border:none ;
+    background: #1877F2;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    line-height: 48px;
+    font-style: normal;
+    font-weight: 700;
+    color: rgb(255,255,255);
+    
+}
+h3{
+    padding-top: 30px;
+    font-size: 18px;
+    line-height: 22px;
+    font-weight: 400;
+    font-family: SFProDisplay-Regular, Helvetica, Arial, sans-serif;
+    color:rgb(28, 30, 33);
+    font-style: normal;
+}
+h1{
+    font-weight: 700;
+    font-style: normal;
+    font-family: Arial, Helvetica, sans-serif;
+    font: size 30px;
+    line-height: 40px;
+    text-align: start;
+    letter-spacing: normal;
+    color: #0866FF;
+}
+.me{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    
+        padding-bottom: 30px;
+        gap: 0.5rem;
+        justify-content: space-between;
+}
+.me >div{
+    justify-content: space-between;
+    
+}
+:placeholder-shown{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    font-style: normal;
+    line-height: 16;
+    font-weight: 400;
+    color: #1d2129;
+    padding-left: 1.3rem;
+}
+a{
+    color: rgb(24,119,242);
+}
+button:hover{
+    cursor: pointer ;
+}

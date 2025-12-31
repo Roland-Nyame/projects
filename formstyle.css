@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: o;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #f9f9f9;
+    font-family: "Roboto" , sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.card{
+    display: flex;
+    justify-content: center;
+    
+}
+form{
+    width:min(350px , 90% ) ;
+    padding: 1.5rem;
+     display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    justify-content: center;
+    object-fit: contain;
+    box-shadow: rgba(4, 190, 166, 0.25) 0px 13px 27px -5px, rgba(4, 190, 166, 0.3) 0px 8px 16px -8px;
+   object-fit: contain;
+}
+.card .header{
+    flex:1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.4rem;
+
+}
+.card .data{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.7rem;
+}
+.card .data >div{
+    flex: 1;
+display: flex;
+flex-direction: column;
+gap: 0.7rem;
+
+}
+.card .data >div >input{
+    height: 40px;
+    outline: none;
+    border-radius: 10px;
+    text-decoration: none;
+    border: 1px #838383 solid;
+    text-align: center;
+}
+:placeholder-shown{
+    padding: 0.9rem;
+}
+.btn{
+    flex: 1;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 0.9rem;
+    flex-direction: row-reverse;
+    
+}
+button{
+    height: 40px;
+    width: 40%;
+    background: blue;
+    color: white;
+}
